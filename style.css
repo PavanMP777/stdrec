@@ -1,0 +1,10 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    margin: 20px;
+    line-height: 1.6;
+    padding: 1rem;
+}
+.error{
+    color: red;
+    font-style: italic;
+}
